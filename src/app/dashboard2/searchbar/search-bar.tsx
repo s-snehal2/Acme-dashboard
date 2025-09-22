@@ -1,17 +1,9 @@
 "use client";
 import { Input } from "@/components/ui/input";
-import { SearchIcon, Type } from "lucide-react";
-import React, { useState } from "react";
+import { SearchIcon } from "lucide-react";
+import React from "react";
 
 export default function SearchBar() {
-  const [open, setOpen] = useState<boolean>(true);
-  function handleMouseOver() {
-    setOpen(false);
-  }
-  function handleMouseOut() {
-    setOpen(true);
-  }
-
   return (
     <div className="relative flex items-center bg-secondary rounded-xl w-80">
       <SearchIcon className="absolute right-3 size-5 z-10" />

@@ -1,7 +1,6 @@
 import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Detail } from "./type";
-import { Icon } from "lucide-react";
 
 export default function MyCardDetail({ data }: { data: Detail }) {
   console.log(data);

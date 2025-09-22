@@ -1,5 +1,5 @@
 import { SidebarTrigger } from "@/components/ui/sidebar";
-import { BellIcon, MailIcon, MailXIcon } from "lucide-react";
+import { BellIcon, MailIcon } from "lucide-react";
 import React from "react";
 import SearchBar from "../searchbar/search-bar";
 import { Avatar, AvatarImage } from "@/components/ui/avatar";
